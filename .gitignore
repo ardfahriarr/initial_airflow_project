@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+venv/
+env/
+dist/
+build/
+.env
+dags/ 
+logs/ 
+plugins/ 
+config/
+data/
